@@ -27,7 +27,7 @@ const carreras = {
     "maestria-belleza": {
         nombre: "Maestra en Belleza",
         descripcion: "Programa integral de formación profesional con 9 módulos especializados. Conviértete en un estilista experto dominando todas las áreas de la belleza, desde barbería hasta colorimetría.",
-        duracion: "5 meses (2 veces por semana) o 10 meses (sábados)",
+        duracion: "6 meses (2 veces por semana) o 12 meses (sábados)",
         videoId: "sV3_Bk5__3A",
         modulos: [
             {"numero":"01","nombre":"Peinados","temas":["Exfoliación del cabello","Cepillado y planchado de cabello","Tipo de trenzas","Tipo de ondas","Peinado semirrecogido","Peinado recogido alto","Peinado semirrecogido con trenza","Recogidos elegantes","Peinado vintage","Peinado de novia","Peinado de XV años","Peinados para graduaciones","Peinados infantiles","Peinados románticos"]},

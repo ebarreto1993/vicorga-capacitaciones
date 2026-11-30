@@ -11,7 +11,7 @@ const revistas = {
         "id": "conocenos",
         "titulo": "CONÓCENOS",
         "texto": "SOMOS UNA INSTITUCIÓN DE CAPACITACIÓN EN EL ÁREA DE LA BELLEZA, COMPROMETIDA CON EL DESARROLLO CONSTANTE EN LA FORMACIÓN DE FUTUROS PROFESIONALES Y EMPRESARIOS; SIENDO RECONOCIDOS CON MÁS DE 7 AÑOS EN EL MERCADO, POR NUESTRA EXCELENCIA Y CALIDAD EN LOS PROCESOS DE APRENDIZAJE COMO UNA INSTITUCIÓN LÍDER EN EL AMPLIO MUNDO DE LA BELLEZA.",
-        "imagen": "assets/images/modulo_belleza/m2/m2.jpeg",
+        "imagen": "assets/images/modulo_belleza/m2/m2.png",
         "clase": "beauty-about",
         "marcaAgua": true
       },
