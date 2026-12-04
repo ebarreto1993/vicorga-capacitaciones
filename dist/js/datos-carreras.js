@@ -118,7 +118,7 @@ const carreras = {
         ],
         matricula: 80,
         mensualidad: 150,
-        incluye: ["Uniforme de la academia (chaqueta y capa)", "Mochila", "30% de los materiales para trabajar en clase", "Máquinas para trabajar en clase", "Certificado"]
+        incluye: ["Uniforme de la academia", "Mochila", "30% de los materiales para trabajar en clase", "Certificado"]
     },
     "tatuajes": {
         nombre: "Tatuajes",

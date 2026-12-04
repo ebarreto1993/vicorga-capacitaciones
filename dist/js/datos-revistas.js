@@ -103,7 +103,7 @@ const revistas = {
       {
         "titulo": "CARRERA 10 MESES",
         "horarios": ["SÁBADOS INTENSIVOS (1 VEZ POR SEMANA) · 09:00 A. M. – 04:00 P. M."],
-        "valores": ["MATRÍCULA: $80", "MENSUALIDAD: $120"]
+        "valores": ["MATRÍCULA: $80", "MENSUALIDAD: $150"]
       },
       {
         "titulo": "CARRERA 5 MESES",
