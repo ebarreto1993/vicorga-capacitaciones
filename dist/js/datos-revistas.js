@@ -101,7 +101,7 @@ const revistas = {
     "videoInversion": "assets/images/modulo_belleza/m13/m13.mp4",
     "inversionProgramas": [
       {
-        "titulo": "CARRERA 10 MESES",
+        "titulo": "CARRERA 12 MESES",
         "horarios": ["SÁBADOS INTENSIVOS (1 VEZ POR SEMANA) · 09:00 A. M. – 04:00 P. M."],
         "valores": ["MATRÍCULA: $80", "MENSUALIDAD: $150"]
       },
